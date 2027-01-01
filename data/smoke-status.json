@@ -1,12 +1,12 @@
 {
-  "runAt": "2026-12-31T11:25:09+00:00",
+  "runAt": "2027-01-01T11:37:42+00:00",
   "results": [
     {
       "guide": "pipedrive",
       "toolkit": "pipedrive",
       "tool": "PIPEDRIVE_GET_CURRENT_USER_DATA",
       "status": "pass",
-      "latencyMs": 1240
+      "latencyMs": 1104
     }
   ]
 }
